@@ -1,0 +1,25 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: convert-EOFs
+message: Python program for processing Trimble GPS files for the NASA 88S Traverse
+type: software
+authors:
+  - given-names: Tyler
+    family-names: Sutterley
+    affiliation: University of Washington, Applied Physics Laboratory
+  - given-names: Kelly
+    family-names: Brunt
+    affiliation: National Science Foundation
+repository-code: 'https://github.com/tsutterley/88S'
+version: "0.0.1"
+date-released: "2025-09-24"
+keywords:
+  - GNSS
+  - GPS
+  - Trimble
+  - RINEX
+  - teqc
+  - runpkr00
+license: MIT

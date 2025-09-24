@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "88S"
+version = "0.0.1"
+description = "Python program for processing Trimble GPS files for the NASA 88S Traverse"
+keywords = [
+    "GNSS",
+    "GPS",
+    "Trimble",
+    "RINEX",
+    "tecq",
+    "runpkr00",
+]
+authors = [
+    {name = "Tyler Sutterley"},
+    {email = "tsutterl@uw.edu"}
+]
+maintainers = [
+    {name = "88S contributors"}
+]
+license = {file = "LICENSE"}
+readme = {file = "README.md", content-type = "text/markdown"}
+
+requires-python = "~=3.9"
+
+classifiers=[
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/tsutterley/88S"
+Repository = "https://github.com/tsutterley/88S"
+Issues = "https://github.com/tsutterley/88S/issues"
+
+[project.scripts]
+"runpkr00_teqc.py" = "py88S.runpkr00_teqc:main" 
+
+[tool.setuptools.packages.find]
+exclude = ["run*",]
+
+[tool.ruff]
+line-length = 80
+
+[tool.pixi.workspace]
+name = "88S"
+authors = ["88S contributors"]
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64", "win-64"]
+
+[tool.pixi.pypi-dependencies]
+88S = { path = ".", editable = true }
+
+[tool.pixi.environments]
+default = { solve-group = "default" }
+

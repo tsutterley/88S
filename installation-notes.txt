@@ -1,0 +1,27 @@
+Windows Subsystem for Linux
+https://learn.microsoft.com/en-us/windows/wsl/use-custom-distro
+https://rockylinux.org/
+
+mamba package manager
+https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html
+. Mambaforge-Linux-x86_64.sh
+
+Septentrio RxTools
+https://www.septentrio.com/en/products/gps-gnss-receiver-software/rxtools
+
+GPSBabel
+https://www.gpsbabel.org/download.html
+
+runpkr00
+https://kb.unavco.org/article/trimble-runpkr00-latest-versions-744.html
+https://unavco.knowledgebase.co/assets/runpkr00/runpkr00-6.03-3trmb.x86_64.rpm.zip
+need to have gcc and libT01util installed
+https://kb.unavco.org/file.php?id=873
+
+convert to RINEX
+https://kb.unavco.org/article/trimble-convert-to-rinex-utility-v2-1-1-0-164.html
+https://forms.trimble.com/support_trl.aspx?Nav=Collection-40773
+
+teqc
+https://www.unavco.org/software/data-processing/teqc/teqc.html
+https://www.unavco.org/software/data-processing/teqc/development/teqc_CentOSLx86_64d.zip
